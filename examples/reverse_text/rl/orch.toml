@@ -1,0 +1,13 @@
+batch_size = 128
+rollouts_per_example = 16
+seq_len = 2048
+max_steps = 20
+
+[model]
+name = "/home/user/prime-rl/examples/reverse_text/model"
+
+[sampling]
+max_tokens = 128
+
+[[env]]
+id = "reverse-text"

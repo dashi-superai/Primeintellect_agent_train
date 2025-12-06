@@ -1,0 +1,7 @@
+max_steps = 20
+
+[model]
+name = "/home/user/prime-rl/examples/reverse_text/model"
+
+[optim]
+lr = 3e-6

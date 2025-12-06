@@ -1,0 +1,19 @@
+max_steps = 10
+
+[ckpt] # Checkpoint at the end of training
+
+[model]
+name = "/home/user/prime-rl/examples/reverse_text/model"
+
+[orchestrator]
+seq_len = 4096
+batch_size = 128
+rollouts_per_example = 16
+
+[[orchestrator.env]]
+id = "wordle"
+
+[orchestrator.sampling]
+max_tokens = 128
+
+[trainer]
